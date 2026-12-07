@@ -2,7 +2,7 @@
 
 A small Swift library that grades a [Claude Approvals](https://code.claude.com/docs/en/approvals) observe-mode period **per path class**, with a confidence bound, before you let Claude approve pull requests. It comes with an iOS demo app that runs on Simulator.
 
-Article: (added after publish)
+Article: [Claude Can Approve Your Pull Requests Now. A 98% Observe-Mode Score Isn't Permission.](https://medium.com/@er.rajatlakhina/claude-can-approve-your-pull-requests-now-a-98-observe-mode-score-isnt-permission-65c5e2b0c1b3)
 
 <img src="Demo/Screenshots/pinned.png" alt="The demo app on an iOS 27.2 Simulator. The aggregate card reads 118 of 120 approvals right, 98.3%. Release & trust surface shows Fix the policy, Features & UI shows Keep observing with a 19.1% bound, Tests & docs shows Promote with a 4.6% bound, and Unclassified shows Keep observing with a 49.0% bound." width="360">
 
