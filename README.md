@@ -152,7 +152,7 @@ Then pass your own classes to `PathClassifier(classes:)`.
 - `rm -rf .build && swift build -Xswiftc -warnings-as-errors`: succeeded, Swift 6.4.2, Xcode 27.2, macOS.
 - `swift test`: 35 tests in 6 suites passed.
 - Demo built with `xcodebuild` and launched on a new iPhone 18 Pro Simulator (iOS 27.2), both screens, process alive after each launch; screenshots in `Demo/Screenshots`. Script: `Scripts/simulator-run.sh`.
-- CI: (added after first run)
+- CI: [run 47876788042](https://github.com/rajatslakhina/claude-approvals-observe-mode-article-demo/actions/runs/47876788042): the `library` job (clean build with warnings as errors + `swift test`) passed; the `demo-on-simulator` job was waiting for a GitHub macOS runner at release time.
 
 ## Sources
 
